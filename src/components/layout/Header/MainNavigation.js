@@ -34,6 +34,7 @@ const presaleLink = {
 const comingSoonLink = ["Stake"];
 
 const moreMenuLinks = [
+  { label: "Notes", href: "/notes" },
   // { label: "Transactions", href: "/transactions" },
   // { label: "NFTs", href: "/nfts" },
   { label: "About us", href: "/about" },
